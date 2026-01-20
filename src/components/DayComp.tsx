@@ -9,8 +9,10 @@ type DayProps = {
 export default function DayComp({ dayType, bus }: DayProps) {
   return (
     <>
-      <p className={"bg-blue-500"}>{dayType}</p>
-      <HoursComp bus={bus as Bus} />
+      <details>
+        <summary className="font-bold text-xl">{dayType}</summary>
+        <HoursComp bus={bus as Bus} />
+      </details>
     </>
   )
 }

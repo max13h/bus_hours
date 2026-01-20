@@ -3,3 +3,11 @@
 .container-1 {
   @apply flex flex-col p-4;
 }
+
+.bus-230 {
+  @apply bg-[#7f76b7];
+}
+
+.bus-205 {
+  @apply bg-[#ee3a41];
+}
